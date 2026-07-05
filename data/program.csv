@@ -1,0 +1,522 @@
+exercise_id,week,day,exercise_order,exercise_name,muscle_group,set_type,superset_group,target_reps,sets,source_frame,extraction_status,notes
+w01d01e01,1,1,1,Incline Barbell Press,Chest,Normal Set,,12/12/12/12,4,crop_0022.jpg,extracted,
+w01d01e02,1,1,2,Incline Dumbbell Press,Chest,Normal Set,,12/12/12/12,4,crop_0022.jpg,extracted,
+w01d01e03,1,1,3,Flat Dumbbell Fly,Chest,Normal Set,,12/12/12/12,4,crop_0022.jpg,extracted,
+w01d01e04,1,1,4,Dumbbell Overhead Extension,Triceps,Normal Set,,12/12/12/12,4,crop_0022.jpg,extracted,
+w01d01e05,1,1,5,Leg Raises,Core Abdominals,Normal Set,,25/25/25/25,4,crop_0022.jpg,extracted,
+w01d01e06,1,1,6,Twist Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,crop_0022.jpg,extracted,
+w01d01e07,1,1,7,Lying Side Crunch,Core Abdominals,Normal Set,,10/10/10/10,4,crop_0022.jpg,extracted,
+w01d02e01,1,2,1,Seated Barbell Shoulder Press,Shoulders,Normal Set,,12/12/12/12,4,crop_0025.jpg,extracted,
+w01d02e02,1,2,2,Standing Lateral Raise,Warm Up Upper,Normal Set,,12/12/12/12,4,crop_0025.jpg,extracted,
+w01d02e03,1,2,3,Overhand Front Raise,Shoulders,Normal Set,,12/12/12/12,4,crop_0025.jpg,extracted,
+w01d02e04,1,2,4,Narrow Grip Upright Row,Trapezius,Normal Set,,12/12/12/12,4,crop_0025.jpg,extracted,
+w01d02e05,1,2,5,Seated Rear Delt Fly,Shoulders,Normal Set,,12/12/12/12,4,crop_0025.jpg,extracted,
+w01d02e06,1,2,6,Standing Behind The Neck Press,Shoulders,Normal Set,,12/12/12/12,4,crop_0025.jpg,extracted,
+w01d03e01,1,3,1,Low Bar Squat,Glutes,Normal Set,,12/12/12/12,4,crop_0029/crop_0033.jpg,extracted,
+w01d03e02,1,3,2,Full Depth Leg Press,Hamstrings,Normal Set,,12/12/12/12,4,crop_0029/crop_0033.jpg,extracted,
+w01d03e03,1,3,3,Hack Squat,Quadriceps,Normal Set,,12/12/12/12,4,crop_0029/crop_0033.jpg,extracted,
+w01d03e04,1,3,4,Leg Extension,Quadriceps,Normal Set,,12/12/12/12,4,crop_0029/crop_0033.jpg,extracted,
+w01d03e05,1,3,5,Lying Hamstring Curl,Hamstrings,Normal Set,,12/12/12/12,4,crop_0029/crop_0033.jpg,extracted,
+w01d03e06,1,3,6,Seated Calf Raise Neutral,Calves,Normal Set,,12/12/12/12,4,crop_0029/crop_0033.jpg,extracted,
+w01d03e07,1,3,7,Leg Raises,Core Abdominals,Normal Set,,25/25/25/25,4,crop_0029/crop_0033.jpg,extracted,
+w01d03e08,1,3,8,Twist Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,crop_0029/crop_0033.jpg,extracted,
+w01d03e09,1,3,9,Lying Side Crunch,Core Abdominals,Normal Set,,10/10/10/10,4,crop_0029/crop_0033.jpg,extracted,
+w01d04e01,1,4,1,Conventional Deadlift,Back,Normal Set,,12/12/12/12,4,crop_0040.jpg,extracted,
+w01d04e02,1,4,2,Barbell Row,Back,Normal Set,,12/12/12/12,4,crop_0040.jpg,extracted,
+w01d04e03,1,4,3,Pullups,Back,Normal Set,,12/12/12/12,4,crop_0040.jpg,extracted,
+w01d04e04,1,4,4,Narrow Grip Pulldown,Back,Normal Set,,12/12/12/12,4,crop_0040.jpg,extracted,
+w01d04e05,1,4,5,Seated Close Grip Row Forward,Back,Normal Set,,12/12/12/12,4,crop_0040.jpg,extracted,
+w01d04e06,1,4,6,Incline Dumbbell Row,Back,Normal Set,,12/12/12/12,4,crop_0040.jpg,extracted,
+w01d04e07,1,4,7,Back Extensions,Back,Normal Set,,12/12/12/12,4,crop_0040.jpg,extracted,
+w01d04e08,1,4,8,Barbell Shrug,Trapezius,Normal Set,,12/12/12/12,4,crop_0040.jpg,extracted,
+w01d05e01,1,5,1,Alternating Dumbbell Curl,Biceps,Normal Set,,12/12/12/12,4,crop_0043/crop_0046.jpg,extracted,
+w01d05e02,1,5,2,EZ Bar Curl,Biceps,Normal Set,,12/12/12/12,4,crop_0043/crop_0046.jpg,extracted,
+w01d05e03,1,5,3,Preacher Hammer Curl,Biceps,Normal Set,,12/12/12/12,4,crop_0043/crop_0046.jpg,extracted,
+w01d05e04,1,5,4,EZ Bar Close Grip Curl,Biceps,Normal Set,,12/12/12/12,4,crop_0043/crop_0046.jpg,extracted,
+w01d05e05,1,5,5,Close Grip Bench,Triceps,Normal Set,,12/12/12/12,4,crop_0043/crop_0046.jpg,extracted,
+w01d05e06,1,5,6,Incline Titan Press,Triceps,Normal Set,,12/12/12/12,4,crop_0043/crop_0046.jpg,extracted,
+w01d05e07,1,5,7,Tricep Extensions,Triceps,Normal Set,,12/12/12/12,4,crop_0043/crop_0046.jpg,extracted,
+w01d05e08,1,5,8,Tricep Pushdown,Triceps,Normal Set,,12/12/12/12,4,crop_0043/crop_0046.jpg,extracted,
+w01d05e09,1,5,9,Leg Raises,Core Abdominals,Normal Set,,25/25/25/25,4,crop_0043/crop_0046.jpg,extracted,
+w01d05e10,1,5,10,Twist Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,crop_0043/crop_0046.jpg,extracted,
+w01d05e11,1,5,11,Lying Side Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,crop_0043/crop_0046.jpg,extracted,
+w02d01e01,2,1,1,Incline Dumbbell Press,Chest,Normal Set,,12/12/12/12,4,crop_0051/crop_0052.jpg,extracted,
+w02d01e02,2,1,2,Flat Dumbbell Press,Chest,Normal Set,,12/12/12/12,4,crop_0051/crop_0052.jpg,extracted,
+w02d01e03,2,1,3,Incline Dumbbell Fly,Chest,Normal Set,,12/12/12/12,4,crop_0051/crop_0052.jpg,extracted,
+w02d01e04,2,1,4,Chair Dips,Triceps,Normal Set,,12/12/12/12,4,crop_0051/crop_0052.jpg,extracted,
+w02d01e05,2,1,5,Reverse Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,crop_0051/crop_0052.jpg,extracted,
+w02d01e06,2,1,6,Crunches Legs Up,Core Abdominals,Normal Set,,25/25/25/25,4,crop_0051/crop_0052.jpg,extracted,
+w02d01e07,2,1,7,Hands Between Leg Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,crop_0051/crop_0052.jpg,extracted,
+w02d02e01,2,2,1,Seated Barbell Shoulder Press,Shoulders,Normal Set,,12/12/12/12,4,crop_0055.jpg,extracted,
+w02d02e02,2,2,2,Standing Lateral Raise,Warm Up Upper,Normal Set,,12/12/12/12,4,crop_0055.jpg,extracted,
+w02d02e03,2,2,3,Overhand Front Raise,Shoulders,Normal Set,,12/12/12/12,4,crop_0055.jpg,extracted,
+w02d02e04,2,2,4,Narrow Grip Upright Row,Trapezius,Normal Set,,12/12/12/12,4,crop_0055.jpg,extracted,
+w02d02e05,2,2,5,Seated Rear Delt Fly,Shoulders,Normal Set,,12/12/12/12,4,crop_0055.jpg,extracted,
+w02d02e06,2,2,6,Standing Behind The Neck Press,Shoulders,Normal Set,,12/12/12/12,4,crop_0055.jpg,extracted,
+w02d03e01,2,3,1,Mike O'hearn Front Squat,Quadriceps,Normal Set,,12/12/12/12,4,crop_0059/crop_0062/crop_0064.jpg,extracted,
+w02d03e02,2,3,2,Single Leg Leg Press,Hamstrings,Normal Set,,12/12/12/12,4,crop_0059/crop_0062/crop_0064.jpg,extracted,
+w02d03e03,2,3,3,Leg Extension,Quadriceps,Normal Set,,12/12/12/12,4,crop_0059/crop_0062/crop_0064.jpg,extracted,
+w02d03e04,2,3,4,Lying Hamstring Curl,Hamstrings,Super Set,SS1,12/12/12/12,4,crop_0059/crop_0062/crop_0064.jpg,extracted,
+w02d03e05,2,3,5,Single Leg Prone Hamstring Curl,Hamstrings,Super Set,SS1,12/12/12/12,4,crop_0059/crop_0062/crop_0064.jpg,extracted,
+w02d03e06,2,3,6,Seated Hamstring Curl,Hamstrings,Normal Set,,12/12/12/12,4,crop_0059/crop_0062/crop_0064.jpg,extracted,
+w02d03e07,2,3,7,Single Leg Db Calf Raise,Calves,Normal Set,,12/12/12/12,4,crop_0059/crop_0062/crop_0064.jpg,extracted,
+w02d03e08,2,3,8,Elevated Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,crop_0059/crop_0062/crop_0064.jpg,extracted,
+w02d03e09,2,3,9,Crunches Legs Up,Core Abdominals,Normal Set,,25/25/25/25,4,crop_0059/crop_0062/crop_0064.jpg,extracted,
+w02d03e10,2,3,10,Hands Between Leg Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,crop_0059/crop_0062/crop_0064.jpg,extracted,
+w02d04e01,2,4,1,Conventional Deadlift,Back,Normal Set,,12/12/12/12,4,crop_0069.jpg,extracted,
+w02d04e02,2,4,2,Reverse Grip Row,Back,Normal Set,,12/12/12/12,4,crop_0069.jpg,extracted,
+w02d04e03,2,4,3,Pullups,Back,Normal Set,,12/12/12/12,4,crop_0069.jpg,extracted,
+w02d04e04,2,4,4,Behind The Neck Pulldown,Back,Normal Set,,12/12/12/12,4,crop_0069.jpg,extracted,
+w02d04e05,2,4,5,Seated Close Grip Row Forward,Back,Normal Set,,12/12/12/12,4,crop_0069.jpg,extracted,
+w02d04e06,2,4,6,Incline Dumbbell Row,Back,Normal Set,,12/12/12/12,4,crop_0069.jpg,extracted,
+w02d04e07,2,4,7,Back Extensions,Back,Normal Set,,12/12/12/12,4,crop_0069.jpg,extracted,
+w02d04e08,2,4,8,Barbell Shrug,Trapezius,Normal Set,,12/12/12/12,4,crop_0069.jpg,extracted,
+w02d05e01,2,5,1,Alternating Dumbbell Curl,Biceps,Normal Set,,12/12/12/12,4,crop_0073/crop_0075/crop_0078.jpg,extracted,
+w02d05e02,2,5,2,Ez Bar Curl,Biceps,Normal Set,,12/12/12/12,4,crop_0073/crop_0075/crop_0078.jpg,extracted,
+w02d05e03,2,5,3,Concentration Curl,Biceps,Normal Set,,12/12/12/12,4,crop_0073/crop_0075/crop_0078.jpg,extracted,
+w02d05e04,2,5,4,Hammer Curl,Biceps,Normal Set,,12/12/12/12,4,crop_0073/crop_0075/crop_0078.jpg,extracted,
+w02d05e05,2,5,5,Tricep Extensions Behind The Head,Triceps,Normal Set,,12/12/12/12,4,crop_0073/crop_0075/crop_0078.jpg,extracted,
+w02d05e06,2,5,6,Incline Titan Press,Triceps,Normal Set,,12/12/12/12,4,crop_0073/crop_0075/crop_0078.jpg,extracted,
+w02d05e07,2,5,7,Tricep Extensions,Triceps,Normal Set,,12/12/12/12,4,crop_0073/crop_0075/crop_0078.jpg,extracted,
+w02d05e08,2,5,8,Overhead Cable Extensions,Triceps,Normal Set,,12/12/12/12,4,crop_0073/crop_0075/crop_0078.jpg,extracted,
+w02d05e09,2,5,9,Crunches Legs Up,Core Abdominals,Normal Set,,25/25/25/25,4,crop_0073/crop_0075/crop_0078.jpg,extracted,
+w02d05e10,2,5,10,Crunches Legs Up,Core Abdominals,Normal Set,,25/25/25/25,4,crop_0073/crop_0075/crop_0078.jpg,extracted,duplicate exercise card appears separately in source
+w02d05e11,2,5,11,Hands Between Leg Crunch,Core Abdominals,Normal Set,,10/10/10/10,4,crop_0073/crop_0075/crop_0078.jpg,extracted,
+w03d01e01,3,1,1,Incline Barbell Press,Chest,Normal Set,,12/12/12/12,4,frame_0082,extracted,
+w03d01e02,3,1,2,Flat Dumbbell Press,Chest,Normal Set,,12/12/12/12,4,frame_0082,extracted,
+w03d01e03,3,1,3,Flat Dumbbell Fly,Chest,Normal Set,,12/12/12/12,4,frame_0082,extracted,
+w03d01e04,3,1,4,Dumbbell Overhead Extension,Triceps,Normal Set,,12/12/12/12,4,frame_0082,extracted,
+w03d01e05,3,1,5,Leg Raises,Core Abdominals,Normal Set,,25/25/25/25,4,frame_0082,extracted,
+w03d01e06,3,1,6,Twist Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,frame_0082,extracted,
+w03d01e07,3,1,7,Crunches Legs Up,Core Abdominals,Normal Set,,25/25/25/25,4,frame_0082,extracted,
+w03d02e01,3,2,1,Seated Barbell Shoulder Press,Shoulders,Normal Set,,12/12/12/12,4,frame_0084,extracted,
+w03d02e02,3,2,2,Standing Lateral Raise,Warm Up Upper,Normal Set,,12/12/12/12,4,frame_0084,extracted,
+w03d02e03,3,2,3,Overhand Front Raise,Shoulders,Normal Set,,12/12/12/12,4,frame_0084,extracted,
+w03d02e04,3,2,4,Narrow Grip Upright Row,Trapezius,Normal Set,,12/12/12/12,4,frame_0084,extracted,
+w03d02e05,3,2,5,Seated Rear Delt Fly,Shoulders,Normal Set,,12/12/12/12,4,frame_0084,extracted,
+w03d02e06,3,2,6,Standing Behind The Neck Press,Shoulders,Normal Set,,12/12/12/12,4,frame_0084,extracted,
+w03d03e01,3,3,1,Anderson Squat,Glutes,Normal Set,,12/12/12/12,4,frames_0088_0092,extracted,
+w03d03e02,3,3,2,Full Depth Leg Press,Hamstrings,Normal Set,,12/12/12/12,4,frames_0088_0092,extracted,
+w03d03e03,3,3,3,Hack Squat,Quadriceps,Normal Set,,12/12/12/12,4,frames_0088_0092,extracted,
+w03d03e04,3,3,4,Leg Extension,Quadriceps,Normal Set,,12/12/12/12,4,frames_0088_0092,extracted,
+w03d03e05,3,3,5,Lying Hamstring Curl,Hamstrings,Super Set,SS1,12/12/12/12,4,frames_0088_0092,extracted,
+w03d03e06,3,3,6,Single Leg Prone Hamstring Curl,Hamstrings,Super Set,SS1,12/12/12/12,4,frames_0088_0092,extracted,
+w03d03e07,3,3,7,Single Leg Db Calf Raise,Calves,Normal Set,,12/12/12/12,4,frames_0088_0092,extracted,
+w03d03e08,3,3,8,Leg Raises,Core Abdominals,Normal Set,,25/25/25/25,4,frames_0088_0092,extracted,
+w03d03e09,3,3,9,Cable Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,frames_0088_0092,extracted,
+w03d03e10,3,3,10,Crunches Legs Up,Core Abdominals,Normal Set,,10/10/10/10,4,frames_0088_0092,extracted,
+w03d04e01,3,4,1,Conventional Deadlift,Back,Normal Set,,12/12/12/12,4,frame_0097,extracted,
+w03d04e02,3,4,2,Reverse Grip Row,Back,Normal Set,,12/12/12/12,4,frame_0097,extracted,
+w03d04e03,3,4,3,Pullups,Back,Normal Set,,12/12/12/12,4,frame_0097,extracted,
+w03d04e04,3,4,4,Behind The Neck Pulldown,Back,Normal Set,,12/12/12/12,4,frame_0097,extracted,
+w03d04e05,3,4,5,Seated Close Grip Row Forward,Back,Normal Set,,12/12/12/12,4,frame_0097,extracted,
+w03d04e06,3,4,6,Incline Dumbbell Row,Back,Normal Set,,12/12/12/12,4,frame_0097,extracted,
+w03d04e07,3,4,7,Back Extensions,Back,Normal Set,,12/12/12/12,4,frame_0097,extracted,
+w03d04e08,3,4,8,Barbell Shrug,Trapezius,Normal Set,,12/12/12/12,4,frame_0097,extracted,
+w03d05e01,3,5,1,Alternating Dumbbell Curl,Biceps,Normal Set,,12/12/12/12,4,frames_0101_0103,extracted,
+w03d05e02,3,5,2,EZ Bar Curl,Biceps,Normal Set,,12/12/12/12,4,frames_0101_0103,extracted,
+w03d05e03,3,5,3,Concentration Curl,Biceps,Normal Set,,12/12/12/12,4,frames_0101_0103,extracted,
+w03d05e04,3,5,4,EZ Bar Close Grip Curl,Biceps,Normal Set,,12/12/12/12,4,frames_0101_0103,extracted,
+w03d05e05,3,5,5,Close Grip Bench,Triceps,Normal Set,,12/12/12/12,4,frames_0101_0103,extracted,
+w03d05e06,3,5,6,Incline Titan Press,Triceps,Normal Set,,12/12/12/12,4,frames_0101_0103,extracted,
+w03d05e07,3,5,7,Tricep Extensions,Triceps,Normal Set,,12/12/12/12,4,frames_0101_0103,extracted,
+w03d05e08,3,5,8,Tricep Pushdown,Triceps,Normal Set,,12/12/12/12,4,frames_0101_0103,extracted,
+w03d05e09,3,5,9,Leg Raises,Core Abdominals,Normal Set,,25/25/25/25,4,frames_0101_0103,extracted,
+w03d05e10,3,5,10,Reverse Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,frames_0101_0103,extracted,
+w03d05e11,3,5,11,Crunches Legs Up,Core Abdominals,Normal Set,,10/10/10/10,4,frames_0101_0103,extracted,
+w04d01e01,4,1,1,Incline Dumbbell Press,Chest,Normal Set,,12/12/12/12,4,frame_0108,extracted,
+w04d01e02,4,1,2,Barbell Bench Press,Chest,Normal Set,,12/12/12/12,4,frame_0108,extracted,
+w04d01e03,4,1,3,Incline Dumbbell Fly,Chest,Normal Set,,12/12/12/12,4,frame_0108,extracted,
+w04d01e04,4,1,4,Machine Dip,Triceps,Normal Set,,12/12/12/12,4,frame_0108,extracted,
+w04d01e05,4,1,5,Hands Between Leg Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,frame_0108,extracted,
+w04d01e06,4,1,6,Lying Side Crunch,Core Abdominals,Normal Set,,10/10/10/10,4,frame_0108,extracted,
+w04d01e07,4,1,7,Twist Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,frame_0108,extracted,
+w04d02e01,4,2,1,Dumbbell Shoulder Press,Shoulders,Normal Set,,12/12/12/12,4,frame_0111,extracted,
+w04d02e02,4,2,2,Standing Lateral Raise,Warm Up Upper,Normal Set,,12/12/12/12,4,frame_0111,extracted,
+w04d02e03,4,2,3,Overhand Front Raise,Shoulders,Normal Set,,12/12/12/12,4,frame_0111,extracted,
+w04d02e04,4,2,4,Narrow Grip Upright Row,Trapezius,Normal Set,,12/12/12/12,4,frame_0111,extracted,
+w04d02e05,4,2,5,Seated Rear Delt Fly,Shoulders,Normal Set,,12/12/12/12,4,frame_0111,extracted,
+w04d02e06,4,2,6,Standing Behind The Neck Press,Shoulders,Normal Set,,12/12/12/12,4,frame_0111,extracted,
+w04d03e01,4,3,1,Mike O'hearn Front Squat,Quadriceps,Normal Set,,12/12/12/12,4,frames_0114_0118,extracted,
+w04d03e02,4,3,2,Single Leg Leg Press,Hamstrings,Normal Set,,12/12/12/12,4,frames_0114_0118,extracted,
+w04d03e03,4,3,3,Hack Squat,Quadriceps,Normal Set,,12/12/12/12,4,frames_0114_0118,extracted,
+w04d03e04,4,3,4,Leg Extension,Quadriceps,Normal Set,,12/12/12/12,4,frames_0114_0118,extracted,
+w04d03e05,4,3,5,Lying Hamstring Curl,Hamstrings,Super Set,SS1,12/12/12/12,4,frames_0114_0118,extracted,
+w04d03e06,4,3,6,Single Leg Prone Hamstring Curl,Hamstrings,Super Set,SS1,12/12/12/12,4,frames_0114_0118,extracted,
+w04d03e07,4,3,7,Single Leg Db Calf Raise,Calves,Normal Set,,12/12/12/12,4,frames_0114_0118,extracted,
+w04d03e08,4,3,8,Hands Between Leg Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,frames_0114_0118,extracted,
+w04d03e09,4,3,9,Lying Side Crunch,Core Abdominals,Normal Set,,10/10/10/10,4,frames_0114_0118,extracted,
+w04d03e10,4,3,10,Twist Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,frames_0114_0118,extracted,
+w04d04e01,4,4,1,Conventional Deadlift,Back,Normal Set,,12/12/12/12,4,frame_0125,extracted,
+w04d04e02,4,4,2,Reverse Grip Row,Back,Normal Set,,12/12/12/12,4,frame_0125,extracted,
+w04d04e03,4,4,3,Narrow Grip Pulldown,Back,Normal Set,,12/12/12/12,4,frame_0125,extracted,
+w04d04e04,4,4,4,Seated Close Grip Row Forward,Back,Normal Set,,12/12/12/12,4,frame_0125,extracted,
+w04d04e05,4,4,5,Incline Dumbbell Row,Back,Normal Set,,12/12/12/12,4,frame_0125,extracted,
+w04d04e06,4,4,6,Back Extensions,Back,Normal Set,,12/12/12/12,4,frame_0125,extracted,
+w04d04e07,4,4,7,Barbell Shrug,Trapezius,Normal Set,,12/12/12/12,4,frame_0125,extracted,
+w04d05e01,4,5,1,Alternating Dumbbell Curl,Biceps,Normal Set,,12/12/12/12,4,frames_0132_0136,extracted,
+w04d05e02,4,5,2,EZ Bar Curl,Biceps,Normal Set,,12/12/12/12,4,frames_0132_0136,extracted,
+w04d05e03,4,5,3,Concentration Curl,Biceps,Normal Set,,12/12/12/12,4,frames_0132_0136,extracted,
+w04d05e04,4,5,4,Hammer Curl,Biceps,Normal Set,,12/12/12/12,4,frames_0132_0136,extracted,
+w04d05e05,4,5,5,EZ Bar Close Grip Curl,Biceps,Normal Set,,12/12/12/12,4,frames_0132_0136,extracted,
+w04d05e06,4,5,6,Incline Titan Press,Triceps,Normal Set,,12/12/12/12,4,frames_0132_0136,extracted,
+w04d05e07,4,5,7,Tricep Extensions,Triceps,Normal Set,,12/12/12/12,4,frames_0132_0136,extracted,
+w04d05e08,4,5,8,Tricep Pushdown,Triceps,Normal Set,,12/12/12/12,4,frames_0132_0136,extracted,
+w04d05e09,4,5,9,Overhead Cable Extensions,Triceps,Normal Set,,12/12/12/12,4,frames_0132_0136,extracted,
+w04d05e10,4,5,10,Hands Between Leg Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,frames_0132_0136,extracted,
+w04d05e11,4,5,11,Lying Side Crunch,Core Abdominals,Normal Set,,10/10/10/10,4,frames_0132_0136,extracted,
+w04d05e12,4,5,12,Twist Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,frames_0132_0136,extracted,
+w05d01e01,5,1,1,Incline Barbell Press,Chest,Normal Set,,8/8/8/8,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d01e02,5,1,2,Incline Dumbbell Press,Chest,Normal Set,,8/8/8/8,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d01e03,5,1,3,Flat Dumbbell Fly,Chest,Normal Set,,8/8/8/8,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d01e04,5,1,4,Dumbbell Overhead Extension,Triceps,Normal Set,,8/8/8/8,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d01e05,5,1,5,Leg Raises,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d01e06,5,1,6,Twist Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d01e07,5,1,7,Lying Side Crunch,Core Abdominals,Normal Set,,10/10/10/10,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d02e01,5,2,1,Seated Barbell Shoulder Press,Shoulders,Normal Set,,8/8/8/8,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d02e02,5,2,2,Standing Lateral Raise,Warm Up Upper,Normal Set,,8/8/8/8,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d02e03,5,2,3,Overhand Front Raise,Shoulders,Normal Set,,8/8/8/8,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d02e04,5,2,4,Narrow Grip Upright Row,Trapezius,Normal Set,,8/8/8/8,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d02e05,5,2,5,Seated Rear Delt Fly,Shoulders,Normal Set,,8/8/8/8,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d02e06,5,2,6,Standing Behind The Neck Press,Shoulders,Normal Set,,8/8/8/8,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d03e01,5,3,1,Low Bar Squat,Glutes,Normal Set,,8/8/8/8,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d03e02,5,3,2,Full Depth Leg Press,Hamstrings,Normal Set,,8/8/8/8,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d03e03,5,3,3,Hack Squat,Quadriceps,Normal Set,,8/8/8/8,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d03e04,5,3,4,Leg Extension,Quadriceps,Normal Set,,8/8/8/8,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d03e05,5,3,5,Lying Hamstring Curl,Hamstrings,Normal Set,,8/8/8/8,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d03e06,5,3,6,Seated Calf Raise Neutral,Calves,Normal Set,,8/8/8/8,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d03e07,5,3,7,Leg Raises,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d03e08,5,3,8,Twist Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d03e09,5,3,9,Lying Side Crunch,Core Abdominals,Normal Set,,10/10/10/10,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d04e01,5,4,1,Conventional Deadlift,Back,Normal Set,,8/8/8/8,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d04e02,5,4,2,Barbell Row,Back,Normal Set,,8/8/8/8,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d04e03,5,4,3,Pullups,Back,Normal Set,,8/8/8/8,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d04e04,5,4,4,Narrow Grip Pulldown,Back,Normal Set,,8/8/8/8,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d04e05,5,4,5,Seated Close Grip Row Forward,Back,Normal Set,,8/8/8/8,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d04e06,5,4,6,Incline Dumbbell Row,Back,Normal Set,,8/8/8/8,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d04e07,5,4,7,Back Extensions,Back,Normal Set,,8/8/8/8,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d04e08,5,4,8,Barbell Shrug,Trapezius,Normal Set,,8/8/8/8,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d05e01,5,5,1,Alternating Dumbbell Curl,Biceps,Normal Set,,8/8/8/8,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d05e02,5,5,2,EZ Bar Curl,Biceps,Normal Set,,8/8/8/8,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d05e03,5,5,3,Preacher Hammer Curl,Biceps,Normal Set,,8/8/8/8,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d05e04,5,5,4,EZ Bar Close Grip Curl,Biceps,Normal Set,,8/8/8/8,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d05e05,5,5,5,Close Grip Bench,Triceps,Normal Set,,8/8/8/8,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d05e06,5,5,6,Incline Titan Press,Triceps,Normal Set,,8/8/8/8,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d05e07,5,5,7,Tricep Extensions,Triceps,Normal Set,,8/8/8/8,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d05e08,5,5,8,Tricep Pushdown,Triceps,Normal Set,,8/8/8/8,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d05e09,5,5,9,Leg Raises,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d05e10,5,5,10,Twist Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w05d05e11,5,5,11,Lying Side Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 5 phase.
+w06d01e01,6,1,1,Incline Dumbbell Press,Chest,Normal Set,,8/8/8/8,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d01e02,6,1,2,Flat Dumbbell Press,Chest,Normal Set,,8/8/8/8,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d01e03,6,1,3,Incline Dumbbell Fly,Chest,Normal Set,,8/8/8/8,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d01e04,6,1,4,Chair Dips,Triceps,Normal Set,,8/8/8/8,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d01e05,6,1,5,Reverse Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d01e06,6,1,6,Crunches Legs Up,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d01e07,6,1,7,Hands Between Leg Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d02e01,6,2,1,Seated Barbell Shoulder Press,Shoulders,Normal Set,,8/8/8/8,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d02e02,6,2,2,Standing Lateral Raise,Warm Up Upper,Normal Set,,8/8/8/8,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d02e03,6,2,3,Overhand Front Raise,Shoulders,Normal Set,,8/8/8/8,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d02e04,6,2,4,Narrow Grip Upright Row,Trapezius,Normal Set,,8/8/8/8,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d02e05,6,2,5,Seated Rear Delt Fly,Shoulders,Normal Set,,8/8/8/8,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d02e06,6,2,6,Standing Behind The Neck Press,Shoulders,Normal Set,,8/8/8/8,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d03e01,6,3,1,Mike O'hearn Front Squat,Quadriceps,Normal Set,,8/8/8/8,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d03e02,6,3,2,Single Leg Leg Press,Hamstrings,Normal Set,,8/8/8/8,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d03e03,6,3,3,Leg Extension,Quadriceps,Normal Set,,8/8/8/8,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d03e04,6,3,4,Lying Hamstring Curl,Hamstrings,Super Set,SS1,8/8/8/8,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d03e05,6,3,5,Single Leg Prone Hamstring Curl,Hamstrings,Super Set,SS1,8/8/8/8,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d03e06,6,3,6,Seated Hamstring Curl,Hamstrings,Normal Set,,8/8/8/8,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d03e07,6,3,7,Single Leg Db Calf Raise,Calves,Normal Set,,8/8/8/8,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d03e08,6,3,8,Elevated Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d03e09,6,3,9,Crunches Legs Up,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d03e10,6,3,10,Hands Between Leg Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d04e01,6,4,1,Conventional Deadlift,Back,Normal Set,,8/8/8/8,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d04e02,6,4,2,Reverse Grip Row,Back,Normal Set,,8/8/8/8,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d04e03,6,4,3,Pullups,Back,Normal Set,,8/8/8/8,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d04e04,6,4,4,Behind The Neck Pulldown,Back,Normal Set,,8/8/8/8,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d04e05,6,4,5,Seated Close Grip Row Forward,Back,Normal Set,,8/8/8/8,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d04e06,6,4,6,Incline Dumbbell Row,Back,Normal Set,,8/8/8/8,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d04e07,6,4,7,Back Extensions,Back,Normal Set,,8/8/8/8,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d04e08,6,4,8,Barbell Shrug,Trapezius,Normal Set,,8/8/8/8,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d05e01,6,5,1,Alternating Dumbbell Curl,Biceps,Normal Set,,8/8/8/8,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d05e02,6,5,2,Ez Bar Curl,Biceps,Normal Set,,8/8/8/8,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d05e03,6,5,3,Concentration Curl,Biceps,Normal Set,,8/8/8/8,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d05e04,6,5,4,Hammer Curl,Biceps,Normal Set,,8/8/8/8,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d05e05,6,5,5,Tricep Extensions Behind The Head,Triceps,Normal Set,,8/8/8/8,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d05e06,6,5,6,Incline Titan Press,Triceps,Normal Set,,8/8/8/8,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d05e07,6,5,7,Tricep Extensions,Triceps,Normal Set,,8/8/8/8,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d05e08,6,5,8,Overhead Cable Extensions,Triceps,Normal Set,,8/8/8/8,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d05e09,6,5,9,Crunches Legs Up,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d05e10,6,5,10,Crunches Legs Up,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w06d05e11,6,5,11,Hands Between Leg Crunch,Core Abdominals,Normal Set,,10/10/10/10,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 6 phase.
+w07d01e01,7,1,1,Incline Barbell Press,Chest,Normal Set,,8/8/8/8,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d01e02,7,1,2,Flat Dumbbell Press,Chest,Normal Set,,8/8/8/8,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d01e03,7,1,3,Flat Dumbbell Fly,Chest,Normal Set,,8/8/8/8,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d01e04,7,1,4,Dumbbell Overhead Extension,Triceps,Normal Set,,8/8/8/8,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d01e05,7,1,5,Leg Raises,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d01e06,7,1,6,Twist Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d01e07,7,1,7,Crunches Legs Up,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d02e01,7,2,1,Seated Barbell Shoulder Press,Shoulders,Normal Set,,8/8/8/8,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d02e02,7,2,2,Standing Lateral Raise,Warm Up Upper,Normal Set,,8/8/8/8,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d02e03,7,2,3,Overhand Front Raise,Shoulders,Normal Set,,8/8/8/8,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d02e04,7,2,4,Narrow Grip Upright Row,Trapezius,Normal Set,,8/8/8/8,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d02e05,7,2,5,Seated Rear Delt Fly,Shoulders,Normal Set,,8/8/8/8,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d02e06,7,2,6,Standing Behind The Neck Press,Shoulders,Normal Set,,8/8/8/8,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d03e01,7,3,1,Anderson Squat,Glutes,Normal Set,,8/8/8/8,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d03e02,7,3,2,Full Depth Leg Press,Hamstrings,Normal Set,,8/8/8/8,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d03e03,7,3,3,Hack Squat,Quadriceps,Normal Set,,8/8/8/8,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d03e04,7,3,4,Leg Extension,Quadriceps,Normal Set,,8/8/8/8,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d03e05,7,3,5,Lying Hamstring Curl,Hamstrings,Super Set,SS1,8/8/8/8,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d03e06,7,3,6,Single Leg Prone Hamstring Curl,Hamstrings,Super Set,SS1,8/8/8/8,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d03e07,7,3,7,Single Leg Db Calf Raise,Calves,Normal Set,,8/8/8/8,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d03e08,7,3,8,Leg Raises,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d03e09,7,3,9,Cable Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d03e10,7,3,10,Crunches Legs Up,Core Abdominals,Normal Set,,10/10/10/10,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d04e01,7,4,1,Conventional Deadlift,Back,Normal Set,,8/8/8/8,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d04e02,7,4,2,Reverse Grip Row,Back,Normal Set,,8/8/8/8,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d04e03,7,4,3,Pullups,Back,Normal Set,,8/8/8/8,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d04e04,7,4,4,Behind The Neck Pulldown,Back,Normal Set,,8/8/8/8,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d04e05,7,4,5,Seated Close Grip Row Forward,Back,Normal Set,,8/8/8/8,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d04e06,7,4,6,Incline Dumbbell Row,Back,Normal Set,,8/8/8/8,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d04e07,7,4,7,Back Extensions,Back,Normal Set,,8/8/8/8,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d04e08,7,4,8,Barbell Shrug,Trapezius,Normal Set,,8/8/8/8,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d05e01,7,5,1,Alternating Dumbbell Curl,Biceps,Normal Set,,8/8/8/8,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d05e02,7,5,2,EZ Bar Curl,Biceps,Normal Set,,8/8/8/8,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d05e03,7,5,3,Concentration Curl,Biceps,Normal Set,,8/8/8/8,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d05e04,7,5,4,EZ Bar Close Grip Curl,Biceps,Normal Set,,8/8/8/8,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d05e05,7,5,5,Close Grip Bench,Triceps,Normal Set,,8/8/8/8,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d05e06,7,5,6,Incline Titan Press,Triceps,Normal Set,,8/8/8/8,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d05e07,7,5,7,Tricep Extensions,Triceps,Normal Set,,8/8/8/8,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d05e08,7,5,8,Tricep Pushdown,Triceps,Normal Set,,8/8/8/8,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d05e09,7,5,9,Leg Raises,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d05e10,7,5,10,Reverse Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w07d05e11,7,5,11,Crunches Legs Up,Core Abdominals,Normal Set,,10/10/10/10,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 7 phase.
+w08d01e01,8,1,1,Incline Dumbbell Press,Chest,Normal Set,,8/8/8/8,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d01e02,8,1,2,Barbell Bench Press,Chest,Normal Set,,8/8/8/8,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d01e03,8,1,3,Incline Dumbbell Fly,Chest,Normal Set,,8/8/8/8,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d01e04,8,1,4,Machine Dip,Triceps,Normal Set,,8/8/8/8,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d01e05,8,1,5,Hands Between Leg Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d01e06,8,1,6,Lying Side Crunch,Core Abdominals,Normal Set,,10/10/10/10,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d01e07,8,1,7,Twist Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d02e01,8,2,1,Dumbbell Shoulder Press,Shoulders,Normal Set,,8/8/8/8,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d02e02,8,2,2,Standing Lateral Raise,Warm Up Upper,Normal Set,,8/8/8/8,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d02e03,8,2,3,Overhand Front Raise,Shoulders,Normal Set,,8/8/8/8,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d02e04,8,2,4,Narrow Grip Upright Row,Trapezius,Normal Set,,8/8/8/8,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d02e05,8,2,5,Seated Rear Delt Fly,Shoulders,Normal Set,,8/8/8/8,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d02e06,8,2,6,Standing Behind The Neck Press,Shoulders,Normal Set,,8/8/8/8,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d03e01,8,3,1,Mike O'hearn Front Squat,Quadriceps,Normal Set,,8/8/8/8,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d03e02,8,3,2,Single Leg Leg Press,Hamstrings,Normal Set,,8/8/8/8,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d03e03,8,3,3,Hack Squat,Quadriceps,Normal Set,,8/8/8/8,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d03e04,8,3,4,Leg Extension,Quadriceps,Normal Set,,8/8/8/8,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d03e05,8,3,5,Lying Hamstring Curl,Hamstrings,Super Set,SS1,8/8/8/8,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d03e06,8,3,6,Single Leg Prone Hamstring Curl,Hamstrings,Super Set,SS1,8/8/8/8,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d03e07,8,3,7,Single Leg Db Calf Raise,Calves,Normal Set,,8/8/8/8,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d03e08,8,3,8,Hands Between Leg Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d03e09,8,3,9,Lying Side Crunch,Core Abdominals,Normal Set,,10/10/10/10,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d03e10,8,3,10,Twist Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d04e01,8,4,1,Conventional Deadlift,Back,Normal Set,,8/8/8/8,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d04e02,8,4,2,Reverse Grip Row,Back,Normal Set,,8/8/8/8,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d04e03,8,4,3,Narrow Grip Pulldown,Back,Normal Set,,8/8/8/8,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d04e04,8,4,4,Seated Close Grip Row Forward,Back,Normal Set,,8/8/8/8,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d04e05,8,4,5,Incline Dumbbell Row,Back,Normal Set,,8/8/8/8,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d04e06,8,4,6,Back Extensions,Back,Normal Set,,8/8/8/8,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d04e07,8,4,7,Barbell Shrug,Trapezius,Normal Set,,8/8/8/8,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d05e01,8,5,1,Alternating Dumbbell Curl,Biceps,Normal Set,,8/8/8/8,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d05e02,8,5,2,EZ Bar Curl,Biceps,Normal Set,,8/8/8/8,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d05e03,8,5,3,Concentration Curl,Biceps,Normal Set,,8/8/8/8,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d05e04,8,5,4,Hammer Curl,Biceps,Normal Set,,8/8/8/8,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d05e05,8,5,5,EZ Bar Close Grip Curl,Biceps,Normal Set,,8/8/8/8,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d05e06,8,5,6,Incline Titan Press,Triceps,Normal Set,,8/8/8/8,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d05e07,8,5,7,Tricep Extensions,Triceps,Normal Set,,8/8/8/8,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d05e08,8,5,8,Tricep Pushdown,Triceps,Normal Set,,8/8/8/8,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d05e09,8,5,9,Overhead Cable Extensions,Triceps,Normal Set,,8/8/8/8,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d05e10,8,5,10,Hands Between Leg Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d05e11,8,5,11,Lying Side Crunch,Core Abdominals,Normal Set,,10/10/10/10,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w08d05e12,8,5,12,Twist Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 8 phase.
+w09d01e01,9,1,1,Incline Barbell Press,Chest,Normal Set,,5/5/5,3,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d01e02,9,1,2,Incline Dumbbell Press,Chest,Normal Set,,5/5/5,3,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d01e03,9,1,3,Flat Dumbbell Fly,Chest,Normal Set,,5/5/5,3,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d01e04,9,1,4,Dumbbell Overhead Extension,Triceps,Normal Set,,5/5/5,3,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d01e05,9,1,5,Leg Raises,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d01e06,9,1,6,Twist Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d01e07,9,1,7,Lying Side Crunch,Core Abdominals,Normal Set,,20/20/20/20,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d01e08,9,1,8,Treadmill Cool Down,Cool Down,Normal Set,,1 set,1,later_weeks_video_pattern,pattern_derived_from_video,Added in the later 5-rep phase; visible in Week 12 Day 5 source frame.
+w09d02e01,9,2,1,Seated Barbell Shoulder Press,Shoulders,Normal Set,,5/5/5,3,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d02e02,9,2,2,Standing Lateral Raise,Warm Up Upper,Normal Set,,5/5/5,3,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d02e03,9,2,3,Overhand Front Raise,Shoulders,Normal Set,,5/5/5,3,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d02e04,9,2,4,Narrow Grip Upright Row,Trapezius,Normal Set,,5/5/5,3,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d02e05,9,2,5,Seated Rear Delt Fly,Shoulders,Normal Set,,5/5/5,3,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d02e06,9,2,6,Standing Behind The Neck Press,Shoulders,Normal Set,,5/5/5,3,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d02e07,9,2,7,Treadmill Cool Down,Cool Down,Normal Set,,1 set,1,later_weeks_video_pattern,pattern_derived_from_video,Added in the later 5-rep phase; visible in Week 12 Day 5 source frame.
+w09d03e01,9,3,1,Low Bar Squat,Glutes,Normal Set,,5/5/5,3,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d03e02,9,3,2,Full Depth Leg Press,Hamstrings,Normal Set,,5/5/5,3,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d03e03,9,3,3,Hack Squat,Quadriceps,Normal Set,,5/5/5,3,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d03e04,9,3,4,Leg Extension,Quadriceps,Normal Set,,5/5/5,3,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d03e05,9,3,5,Lying Hamstring Curl,Hamstrings,Normal Set,,5/5/5,3,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d03e06,9,3,6,Seated Calf Raise Neutral,Calves,Normal Set,,5/5/5,3,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d03e07,9,3,7,Leg Raises,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d03e08,9,3,8,Twist Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d03e09,9,3,9,Lying Side Crunch,Core Abdominals,Normal Set,,20/20/20/20,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d03e10,9,3,10,Treadmill Cool Down,Cool Down,Normal Set,,1 set,1,later_weeks_video_pattern,pattern_derived_from_video,Added in the later 5-rep phase; visible in Week 12 Day 5 source frame.
+w09d04e01,9,4,1,Conventional Deadlift,Back,Normal Set,,5/5/5,3,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d04e02,9,4,2,Barbell Row,Back,Normal Set,,5/5/5,3,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d04e03,9,4,3,Pullups,Back,Normal Set,,5/5/5,3,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d04e04,9,4,4,Narrow Grip Pulldown,Back,Normal Set,,5/5/5,3,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d04e05,9,4,5,Seated Close Grip Row Forward,Back,Normal Set,,5/5/5,3,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d04e06,9,4,6,Incline Dumbbell Row,Back,Normal Set,,5/5/5,3,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d04e07,9,4,7,Back Extensions,Back,Normal Set,,5/5/5,3,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d04e08,9,4,8,Barbell Shrug,Trapezius,Normal Set,,5/5/5,3,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d04e09,9,4,9,Treadmill Cool Down,Cool Down,Normal Set,,1 set,1,later_weeks_video_pattern,pattern_derived_from_video,Added in the later 5-rep phase; visible in Week 12 Day 5 source frame.
+w09d05e01,9,5,1,Alternating Dumbbell Curl,Biceps,Normal Set,,5/5/5,3,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d05e02,9,5,2,EZ Bar Curl,Biceps,Normal Set,,5/5/5,3,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d05e03,9,5,3,Preacher Hammer Curl,Biceps,Normal Set,,5/5/5,3,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d05e04,9,5,4,EZ Bar Close Grip Curl,Biceps,Normal Set,,5/5/5,3,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d05e05,9,5,5,Close Grip Bench,Triceps,Normal Set,,5/5/5,3,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d05e06,9,5,6,Incline Titan Press,Triceps,Normal Set,,5/5/5,3,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d05e07,9,5,7,Tricep Extensions,Triceps,Normal Set,,5/5/5,3,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d05e08,9,5,8,Tricep Pushdown,Triceps,Normal Set,,5/5/5,3,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d05e09,9,5,9,Leg Raises,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d05e10,9,5,10,Twist Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d05e11,9,5,11,Lying Side Crunch,Core Abdominals,Normal Set,,20/20/20/20,4,template_from_week_1,pattern_derived_from_video,Repeated from Week 1 template; reps adjusted for Week 9 phase.
+w09d05e12,9,5,12,Treadmill Cool Down,Cool Down,Normal Set,,1 set,1,later_weeks_video_pattern,pattern_derived_from_video,Added in the later 5-rep phase; visible in Week 12 Day 5 source frame.
+w10d01e01,10,1,1,Incline Dumbbell Press,Chest,Normal Set,,5/5/5,3,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d01e02,10,1,2,Flat Dumbbell Press,Chest,Normal Set,,5/5/5,3,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d01e03,10,1,3,Incline Dumbbell Fly,Chest,Normal Set,,5/5/5,3,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d01e04,10,1,4,Chair Dips,Triceps,Normal Set,,5/5/5,3,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d01e05,10,1,5,Reverse Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d01e06,10,1,6,Crunches Legs Up,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d01e07,10,1,7,Hands Between Leg Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d01e08,10,1,8,Treadmill Cool Down,Cool Down,Normal Set,,1 set,1,later_weeks_video_pattern,pattern_derived_from_video,Added in the later 5-rep phase; visible in Week 12 Day 5 source frame.
+w10d02e01,10,2,1,Seated Barbell Shoulder Press,Shoulders,Normal Set,,5/5/5,3,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d02e02,10,2,2,Standing Lateral Raise,Warm Up Upper,Normal Set,,5/5/5,3,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d02e03,10,2,3,Overhand Front Raise,Shoulders,Normal Set,,5/5/5,3,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d02e04,10,2,4,Narrow Grip Upright Row,Trapezius,Normal Set,,5/5/5,3,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d02e05,10,2,5,Seated Rear Delt Fly,Shoulders,Normal Set,,5/5/5,3,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d02e06,10,2,6,Standing Behind The Neck Press,Shoulders,Normal Set,,5/5/5,3,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d02e07,10,2,7,Treadmill Cool Down,Cool Down,Normal Set,,1 set,1,later_weeks_video_pattern,pattern_derived_from_video,Added in the later 5-rep phase; visible in Week 12 Day 5 source frame.
+w10d03e01,10,3,1,Mike O'hearn Front Squat,Quadriceps,Normal Set,,5/5/5,3,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d03e02,10,3,2,Single Leg Leg Press,Hamstrings,Normal Set,,5/5/5,3,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d03e03,10,3,3,Leg Extension,Quadriceps,Normal Set,,5/5/5,3,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d03e04,10,3,4,Lying Hamstring Curl,Hamstrings,Super Set,SS1,5/5/5,3,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d03e05,10,3,5,Single Leg Prone Hamstring Curl,Hamstrings,Super Set,SS1,5/5/5,3,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d03e06,10,3,6,Seated Hamstring Curl,Hamstrings,Normal Set,,5/5/5,3,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d03e07,10,3,7,Single Leg Db Calf Raise,Calves,Normal Set,,5/5/5,3,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d03e08,10,3,8,Elevated Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d03e09,10,3,9,Crunches Legs Up,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d03e10,10,3,10,Hands Between Leg Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d03e11,10,3,11,Treadmill Cool Down,Cool Down,Normal Set,,1 set,1,later_weeks_video_pattern,pattern_derived_from_video,Added in the later 5-rep phase; visible in Week 12 Day 5 source frame.
+w10d04e01,10,4,1,Conventional Deadlift,Back,Normal Set,,5/5/5,3,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d04e02,10,4,2,Reverse Grip Row,Back,Normal Set,,5/5/5,3,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d04e03,10,4,3,Pullups,Back,Normal Set,,5/5/5,3,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d04e04,10,4,4,Behind The Neck Pulldown,Back,Normal Set,,5/5/5,3,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d04e05,10,4,5,Seated Close Grip Row Forward,Back,Normal Set,,5/5/5,3,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d04e06,10,4,6,Incline Dumbbell Row,Back,Normal Set,,5/5/5,3,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d04e07,10,4,7,Back Extensions,Back,Normal Set,,5/5/5,3,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d04e08,10,4,8,Barbell Shrug,Trapezius,Normal Set,,5/5/5,3,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d04e09,10,4,9,Treadmill Cool Down,Cool Down,Normal Set,,1 set,1,later_weeks_video_pattern,pattern_derived_from_video,Added in the later 5-rep phase; visible in Week 12 Day 5 source frame.
+w10d05e01,10,5,1,Alternating Dumbbell Curl,Biceps,Normal Set,,5/5/5,3,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d05e02,10,5,2,Ez Bar Curl,Biceps,Normal Set,,5/5/5,3,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d05e03,10,5,3,Concentration Curl,Biceps,Normal Set,,5/5/5,3,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d05e04,10,5,4,Hammer Curl,Biceps,Normal Set,,5/5/5,3,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d05e05,10,5,5,Tricep Extensions Behind The Head,Triceps,Normal Set,,5/5/5,3,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d05e06,10,5,6,Incline Titan Press,Triceps,Normal Set,,5/5/5,3,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d05e07,10,5,7,Tricep Extensions,Triceps,Normal Set,,5/5/5,3,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d05e08,10,5,8,Overhead Cable Extensions,Triceps,Normal Set,,5/5/5,3,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d05e09,10,5,9,Crunches Legs Up,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d05e10,10,5,10,Crunches Legs Up,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d05e11,10,5,11,Hands Between Leg Crunch,Core Abdominals,Normal Set,,10/10/10/10,4,template_from_week_2,pattern_derived_from_video,Repeated from Week 2 template; reps adjusted for Week 10 phase.
+w10d05e12,10,5,12,Treadmill Cool Down,Cool Down,Normal Set,,1 set,1,later_weeks_video_pattern,pattern_derived_from_video,Added in the later 5-rep phase; visible in Week 12 Day 5 source frame.
+w11d01e01,11,1,1,Incline Barbell Press,Chest,Normal Set,,5/5/5,3,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d01e02,11,1,2,Flat Dumbbell Press,Chest,Normal Set,,5/5/5,3,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d01e03,11,1,3,Flat Dumbbell Fly,Chest,Normal Set,,5/5/5,3,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d01e04,11,1,4,Dumbbell Overhead Extension,Triceps,Normal Set,,5/5/5,3,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d01e05,11,1,5,Leg Raises,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d01e06,11,1,6,Twist Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d01e07,11,1,7,Crunches Legs Up,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d01e08,11,1,8,Treadmill Cool Down,Cool Down,Normal Set,,1 set,1,later_weeks_video_pattern,pattern_derived_from_video,Added in the later 5-rep phase; visible in Week 12 Day 5 source frame.
+w11d02e01,11,2,1,Seated Barbell Shoulder Press,Shoulders,Normal Set,,5/5/5,3,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d02e02,11,2,2,Standing Lateral Raise,Warm Up Upper,Normal Set,,5/5/5,3,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d02e03,11,2,3,Overhand Front Raise,Shoulders,Normal Set,,5/5/5,3,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d02e04,11,2,4,Narrow Grip Upright Row,Trapezius,Normal Set,,5/5/5,3,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d02e05,11,2,5,Seated Rear Delt Fly,Shoulders,Normal Set,,5/5/5,3,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d02e06,11,2,6,Standing Behind The Neck Press,Shoulders,Normal Set,,5/5/5,3,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d02e07,11,2,7,Treadmill Cool Down,Cool Down,Normal Set,,1 set,1,later_weeks_video_pattern,pattern_derived_from_video,Added in the later 5-rep phase; visible in Week 12 Day 5 source frame.
+w11d03e01,11,3,1,Anderson Squat,Glutes,Normal Set,,5/5/5,3,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d03e02,11,3,2,Full Depth Leg Press,Hamstrings,Normal Set,,5/5/5,3,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d03e03,11,3,3,Hack Squat,Quadriceps,Normal Set,,5/5/5,3,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d03e04,11,3,4,Leg Extension,Quadriceps,Normal Set,,5/5/5,3,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d03e05,11,3,5,Lying Hamstring Curl,Hamstrings,Super Set,SS1,5/5/5,3,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d03e06,11,3,6,Single Leg Prone Hamstring Curl,Hamstrings,Super Set,SS1,5/5/5,3,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d03e07,11,3,7,Single Leg Db Calf Raise,Calves,Normal Set,,5/5/5,3,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d03e08,11,3,8,Leg Raises,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d03e09,11,3,9,Cable Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d03e10,11,3,10,Crunches Legs Up,Core Abdominals,Normal Set,,10/10/10/10,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d03e11,11,3,11,Treadmill Cool Down,Cool Down,Normal Set,,1 set,1,later_weeks_video_pattern,pattern_derived_from_video,Added in the later 5-rep phase; visible in Week 12 Day 5 source frame.
+w11d04e01,11,4,1,Conventional Deadlift,Back,Normal Set,,5/5/5,3,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d04e02,11,4,2,Reverse Grip Row,Back,Normal Set,,5/5/5,3,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d04e03,11,4,3,Pullups,Back,Normal Set,,5/5/5,3,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d04e04,11,4,4,Behind The Neck Pulldown,Back,Normal Set,,5/5/5,3,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d04e05,11,4,5,Seated Close Grip Row Forward,Back,Normal Set,,5/5/5,3,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d04e06,11,4,6,Incline Dumbbell Row,Back,Normal Set,,5/5/5,3,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d04e07,11,4,7,Back Extensions,Back,Normal Set,,5/5/5,3,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d04e08,11,4,8,Barbell Shrug,Trapezius,Normal Set,,5/5/5,3,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d04e09,11,4,9,Treadmill Cool Down,Cool Down,Normal Set,,1 set,1,later_weeks_video_pattern,pattern_derived_from_video,Added in the later 5-rep phase; visible in Week 12 Day 5 source frame.
+w11d05e01,11,5,1,Alternating Dumbbell Curl,Biceps,Normal Set,,5/5/5,3,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d05e02,11,5,2,EZ Bar Curl,Biceps,Normal Set,,5/5/5,3,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d05e03,11,5,3,Concentration Curl,Biceps,Normal Set,,5/5/5,3,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d05e04,11,5,4,EZ Bar Close Grip Curl,Biceps,Normal Set,,5/5/5,3,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d05e05,11,5,5,Close Grip Bench,Triceps,Normal Set,,5/5/5,3,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d05e06,11,5,6,Incline Titan Press,Triceps,Normal Set,,5/5/5,3,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d05e07,11,5,7,Tricep Extensions,Triceps,Normal Set,,5/5/5,3,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d05e08,11,5,8,Tricep Pushdown,Triceps,Normal Set,,5/5/5,3,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d05e09,11,5,9,Leg Raises,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d05e10,11,5,10,Reverse Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d05e11,11,5,11,Crunches Legs Up,Core Abdominals,Normal Set,,10/10/10/10,4,template_from_week_3,pattern_derived_from_video,Repeated from Week 3 template; reps adjusted for Week 11 phase.
+w11d05e12,11,5,12,Treadmill Cool Down,Cool Down,Normal Set,,1 set,1,later_weeks_video_pattern,pattern_derived_from_video,Added in the later 5-rep phase; visible in Week 12 Day 5 source frame.
+w12d01e01,12,1,1,Incline Dumbbell Press,Chest,Normal Set,,5/5/5,3,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d01e02,12,1,2,Barbell Bench Press,Chest,Normal Set,,5/5/5,3,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d01e03,12,1,3,Incline Dumbbell Fly,Chest,Normal Set,,5/5/5,3,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d01e04,12,1,4,Machine Dip,Triceps,Normal Set,,5/5/5,3,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d01e05,12,1,5,Hands Between Leg Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d01e06,12,1,6,Lying Side Crunch,Core Abdominals,Normal Set,,20/20/20/20,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d01e07,12,1,7,Twist Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d01e08,12,1,8,Treadmill Cool Down,Cool Down,Normal Set,,1 set,1,later_weeks_video_pattern,pattern_derived_from_video,Added in the later 5-rep phase; visible in Week 12 Day 5 source frame.
+w12d02e01,12,2,1,Dumbbell Shoulder Press,Shoulders,Normal Set,,5/5/5,3,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d02e02,12,2,2,Standing Lateral Raise,Warm Up Upper,Normal Set,,5/5/5,3,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d02e03,12,2,3,Overhand Front Raise,Shoulders,Normal Set,,5/5/5,3,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d02e04,12,2,4,Narrow Grip Upright Row,Trapezius,Normal Set,,5/5/5,3,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d02e05,12,2,5,Seated Rear Delt Fly,Shoulders,Normal Set,,5/5/5,3,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d02e06,12,2,6,Standing Behind The Neck Press,Shoulders,Normal Set,,5/5/5,3,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d02e07,12,2,7,Treadmill Cool Down,Cool Down,Normal Set,,1 set,1,later_weeks_video_pattern,pattern_derived_from_video,Added in the later 5-rep phase; visible in Week 12 Day 5 source frame.
+w12d03e01,12,3,1,Mike O'hearn Front Squat,Quadriceps,Normal Set,,5/5/5,3,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d03e02,12,3,2,Single Leg Leg Press,Hamstrings,Normal Set,,5/5/5,3,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d03e03,12,3,3,Hack Squat,Quadriceps,Normal Set,,5/5/5,3,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d03e04,12,3,4,Leg Extension,Quadriceps,Normal Set,,5/5/5,3,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d03e05,12,3,5,Lying Hamstring Curl,Hamstrings,Super Set,SS1,5/5/5,3,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d03e06,12,3,6,Single Leg Prone Hamstring Curl,Hamstrings,Super Set,SS1,5/5/5,3,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d03e07,12,3,7,Single Leg Db Calf Raise,Calves,Normal Set,,5/5/5,3,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d03e08,12,3,8,Hands Between Leg Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d03e09,12,3,9,Lying Side Crunch,Core Abdominals,Normal Set,,20/20/20/20,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d03e10,12,3,10,Twist Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d03e11,12,3,11,Treadmill Cool Down,Cool Down,Normal Set,,1 set,1,later_weeks_video_pattern,pattern_derived_from_video,Added in the later 5-rep phase; visible in Week 12 Day 5 source frame.
+w12d04e01,12,4,1,Conventional Deadlift,Back,Normal Set,,5/5/5,3,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d04e02,12,4,2,Reverse Grip Row,Back,Normal Set,,5/5/5,3,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d04e03,12,4,3,Narrow Grip Pulldown,Back,Normal Set,,5/5/5,3,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d04e04,12,4,4,Seated Close Grip Row Forward,Back,Normal Set,,5/5/5,3,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d04e05,12,4,5,Incline Dumbbell Row,Back,Normal Set,,5/5/5,3,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d04e06,12,4,6,Back Extensions,Back,Normal Set,,5/5/5,3,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d04e07,12,4,7,Barbell Shrug,Trapezius,Normal Set,,5/5/5,3,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d04e08,12,4,8,Treadmill Cool Down,Cool Down,Normal Set,,1 set,1,later_weeks_video_pattern,pattern_derived_from_video,Added in the later 5-rep phase; visible in Week 12 Day 5 source frame.
+w12d05e01,12,5,1,Alternating Dumbbell Curl,Biceps,Normal Set,,5/5/5,3,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d05e02,12,5,2,EZ Bar Curl,Biceps,Normal Set,,5/5/5,3,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d05e03,12,5,3,Concentration Curl,Biceps,Normal Set,,5/5/5,3,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d05e04,12,5,4,Hammer Curl,Biceps,Normal Set,,5/5/5,3,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d05e05,12,5,5,EZ Bar Close Grip Curl,Biceps,Normal Set,,5/5/5,3,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d05e06,12,5,6,Incline Titan Press,Triceps,Normal Set,,5/5/5,3,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d05e07,12,5,7,Tricep Extensions,Triceps,Normal Set,,5/5/5,3,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d05e08,12,5,8,Tricep Pushdown,Triceps,Normal Set,,5/5/5,3,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d05e09,12,5,9,Overhead Cable Extensions,Triceps,Normal Set,,5/5/5,3,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d05e10,12,5,10,Hands Between Leg Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d05e11,12,5,11,Lying Side Crunch,Core Abdominals,Normal Set,,20/20/20/20,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d05e12,12,5,12,Twist Crunch,Core Abdominals,Normal Set,,25/25/25/25,4,template_from_week_4,pattern_derived_from_video,Repeated from Week 4 template; reps adjusted for Week 12 phase.
+w12d05e13,12,5,13,Treadmill Cool Down,Cool Down,Normal Set,,1 set,1,later_weeks_video_pattern,pattern_derived_from_video,Added in the later 5-rep phase; visible in Week 12 Day 5 source frame.

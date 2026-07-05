@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#050507" />
+  <title>Titan Training Tracker</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Personal Program</p>
+        <h1>Titan Training Tracker</h1>
+        <p class="sub">12 weeks • kg • local-only logs</p>
+      </div>
+      <button id="installBtn" class="ghost-btn hidden">Install</button>
+    </header>
+
+    <nav class="bottom-nav" aria-label="Main navigation">
+      <button data-view="workout" class="active">🏋️<span>Workout</span></button>
+      <button data-view="guided">▶️<span>Guided</span></button>
+      <button data-view="progress">📈<span>Progress</span></button>
+      <button data-view="tools">⚙️<span>Tools</span></button>
+    </nav>
+
+    <main>
+      <section id="workoutView" class="view active-view">
+        <div class="sticky-tabs">
+          <div id="weekTabs" class="tabs"></div>
+          <div id="dayTabs" class="tabs day-tabs"></div>
+        </div>
+        <div class="day-summary card-soft">
+          <div>
+            <p class="eyebrow" id="selectedTitle">Week 1 • Day 1</p>
+            <h2 id="dayName">Workout</h2>
+            <p id="dayMeta">0 exercises</p>
+          </div>
+          <div class="progress-ring" id="dayRing">0%</div>
+        </div>
+        <div class="timer-panel card-soft">
+          <div>
+            <p class="eyebrow">Workout Timer</p>
+            <strong id="workoutTimer">00:00:00</strong>
+          </div>
+          <button id="toggleWorkoutTimer" class="primary-btn">Start</button>
+          <button id="resetWorkoutTimer" class="ghost-btn">Reset</button>
+        </div>
+        <div id="exerciseList" class="exercise-list"></div>
+      </section>
+
+      <section id="guidedView" class="view">
+        <div class="guided-card card-soft">
+          <div class="guided-top">
+            <button id="prevExercise" class="ghost-btn">←</button>
+            <div>
+              <p class="eyebrow" id="guidedCounter">Exercise 1 of 1</p>
+              <h2 id="guidedName">Select workout</h2>
+              <p id="guidedMeta"></p>
+            </div>
+            <button id="nextExercise" class="ghost-btn">→</button>
+          </div>
+          <div id="guidedSets" class="sets"></div>
+        </div>
+      </section>
+
+      <section id="progressView" class="view">
+        <div class="stats-grid">
+          <div class="stat-card"><span>Overall</span><strong id="overallProgress">0%</strong></div>
+          <div class="stat-card"><span>Completed Sets</span><strong id="completedSets">0</strong></div>
+          <div class="stat-card"><span>Current Week</span><strong id="statWeek">1</strong></div>
+          <div class="stat-card"><span>PR Count</span><strong id="prCount">0</strong></div>
+        </div>
+        <div class="card-soft">
+          <h2>Weekly Progress</h2>
+          <div id="weeklyProgress"></div>
+        </div>
+        <div class="card-soft">
+          <h2>Bodyweight</h2>
+          <div class="inline-form">
+            <input id="bodyweightInput" type="number" step="0.1" placeholder="kg" />
+            <button id="saveBodyweight" class="primary-btn">Save</button>
+          </div>
+          <div id="bodyweightList" class="small-list"></div>
+        </div>
+        <div class="card-soft">
+          <h2>PR Tracker</h2>
+          <div id="prList" class="small-list"></div>
+        </div>
+      </section>
+
+      <section id="toolsView" class="view">
+        <div class="card-soft">
+          <h2>Rest Timer</h2>
+          <p class="muted">Auto-starts after completing a set. You can also start it manually.</p>
+          <div class="inline-form">
+            <input id="restSeconds" type="number" value="90" min="10" step="5" />
+            <button id="manualRest" class="primary-btn">Start Rest</button>
+          </div>
+          <strong id="restDisplay" class="big-timer">00:00</strong>
+        </div>
+
+        <div class="card-soft">
+          <h2>Progress Photos</h2>
+          <input id="photoInput" type="file" accept="image/*" />
+          <div id="photoGrid" class="photo-grid"></div>
+        </div>
+
+        <div class="card-soft">
+          <h2>Backup</h2>
+          <div class="button-row">
+            <button id="exportData" class="primary-btn">Export Data</button>
+            <label class="ghost-btn file-label">Import Data<input id="importData" type="file" accept="application/json" hidden /></label>
+            <button id="resetAll" class="danger-btn">Reset Logs</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
